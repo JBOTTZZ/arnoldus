@@ -1,0 +1,29 @@
+{
+  "name": "ArtBola v50 — Manajer Sepak Bola 2026/27",
+  "short_name": "ArtBola v50",
+  "description": "Simulasi manajemen sepak bola 2D bergaya sketsa/tinta, 5 liga top Eropa, kompetisi UEFA 3 tier, dan bursa transfer 2026/27.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#0b0e17",
+  "theme_color": "#0b0e17",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
